@@ -1,6 +1,6 @@
 {
  "pood": "Maxima",
- "kogutud": "2026-11-25T15:42:13",
+ "kogutud": "2026-11-29T08:23:21",
  "tooted": [
   {
    "id": "kartul",
@@ -73,14 +73,6 @@
    "kogus": 1000,
    "kaalukaup": true,
    "hind": 2.29
-  },
-  {
-   "id": "suvikõrvits",
-   "nimi": "Suvikõrvits roheline, kg",
-   "link": "https://barbora.ee/p/suvikorvits-roheline-kg",
-   "kogus": 1000,
-   "kaalukaup": true,
-   "hind": 2.69
   },
   {
    "id": "kõrvits",
@@ -161,6 +153,14 @@
    "kogus": 500,
    "kaalukaup": false,
    "hind": 4.39
+  },
+  {
+   "id": "kanafilee",
+   "nimi": "Br.rinnafilee A-klass WELL DONE,500g",
+   "link": "https://barbora.ee/p/broileri-rinnafilee-well-done-500-g",
+   "kogus": 500,
+   "kaalukaup": false,
+   "hind": 2.99
   },
   {
    "id": "kanakoivad",

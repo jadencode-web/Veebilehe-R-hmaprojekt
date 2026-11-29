@@ -1,6 +1,6 @@
 {
  "pood": "Rimi",
- "kogutud": "2026-11-25T15:39:17",
+ "kogutud": "2026-11-29T08:20:23",
  "tooted": [
   {
    "id": "kartul",
@@ -16,7 +16,7 @@
    "link": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/juurviljad-ja-koogiviljad/sibulkoogiviljad/sibul-50-70-mm-kg/p/278770",
    "kogus": 1000,
    "kaalukaup": true,
-   "hind": 0.45
+   "hind": 0.43
   },
   {
    "id": "porgand",
@@ -24,7 +24,7 @@
    "link": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/juurviljad-ja-koogiviljad/porgand/porgand-pestud-kg-eesti/p/276076",
    "kogus": 1000,
    "kaalukaup": true,
-   "hind": 0.45
+   "hind": 0.41
   },
   {
    "id": "kapsas",
@@ -32,7 +32,7 @@
    "link": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/juurviljad-ja-koogiviljad/kapsas/peakapsas-kg-eesti/p/200903",
    "kogus": 1000,
    "kaalukaup": true,
-   "hind": 0.37
+   "hind": 0.36
   },
   {
    "id": "hapukapsas",
@@ -97,6 +97,14 @@
    "kogus": 350,
    "kaalukaup": false,
    "hind": 1.29
+  },
+  {
+   "id": "lillkapsas",
+   "nimi": "Lillkapsas kg",
+   "link": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/juurviljad-ja-koogiviljad/kapsas/lillkapsas-kg/p/200833",
+   "kogus": 1000,
+   "kaalukaup": true,
+   "hind": 2.99
   },
   {
    "id": "küüslauk",
